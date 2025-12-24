@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACCESSTYLE – Stainless Steel Jewelry</title>
+
+    <meta name="description" content="Premium stainless steel bracelets. Minimal, durable, timeless design.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <h1 class="loader-logo">ACCESSTYLE</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky-nav">
+        <div class="nav-logo">ACCESSTYLE</div>
+
+        <button class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero" class="active">Product</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#materials">Material</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero" class="hero">
+
+        <!-- Background Image -->
+        <div class="hero-bg">
+            <img src="Subtle_cinematic_product_202512212127_r0ibs-ezgif.com-video-to-webp-converter (1).webp"
+                alt="Stainless Steel Bracelet" class="hero-image">
+        </div>
+
+        <!-- Overlay -->
+        <div class="hero-overlay">
+
+            <div class="hero-content-left">
+                <h1 class="hero-title">Modern. Durable. Timeless</h1>
+                <h2 class="hero-subtitle">Stainless Steel Redefined</h2>
+
+                <p class="hero-desc">
+                    Crafted from premium <strong>acier inoxydable</strong>, this bracelet is built
+                    for durability, comfort, and modern elegance.
+                    Waterproof, rust-resistant, and designed for everyday wear.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#gallery" class="btn btn-outline">View Gallery</a>
+                    <a href="#" class="btn btn-fill">Buy Now</a>
+                </div>
+            </div>
+
+            <!-- Socials -->
+            <div class="hero-socials">
+                <a href="#" class="social-icon">IG</a>
+                <a href="#" class="social-icon">FB</a>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- PRODUCT GALLERY -->
+    <section id="gallery" class="content-section">
+        <div class="container autoshow">
+            <h2>Product Gallery</h2>
+
+            <div class="product-gallery">
+                <div class="product-card">
+                    <img src="download.jfif" alt="Jewelry 1">
+                </div>
+                <div class="product-card">
+                    <img src="Luxury Gold Bangles – Minimalist & Timeless Jewelry.jfif" alt="Luxury Gold Bangles">
+                </div>
+                <div class="product-card">
+                    <img src="The Town & Country Preppy Awards.jfif" alt="The Town & Country Preppy Awards">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATERIAL -->
+    <section id="materials" class="content-section">
+        <div class="container">
+            <h2>Premium Material</h2>
+            <p>
+                Made from high-quality <strong>acier inoxydable 316L</strong>.
+                Hypoallergenic, waterproof, corrosion-resistant, and built
+                to keep its shine over time.
+            </p>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="content-section">
+        <div class="container">
+            <h2>Customer Reviews</h2>
+
+            <div class="reviews-carousel">
+                <div class="reviews-container">
+                    <div class="review-card active">
+                        <div class="review-content">
+                            <p class="review-text">"Minimal, solid, and elegant. I wear it every day without any damage.
+                                Best purchase I've made!"</p>
+                            <p class="review-author">— Yassine M.</p>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-content">
+                            <p class="review-text">"The quality is incredible. Waterproof and doesn't tarnish at all.
+                                Worth every penny!"</p>
+                            <p class="review-author">— Sarah L.</p>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-content">
+                            <p class="review-text">"Finally found a bracelet that matches my style. Timeless and
+                                sophisticated. Highly recommend!"</p>
+                            <p class="review-author">— Marcus T.</p>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-content">
+                            <p class="review-text">"Comfortable to wear all day. The design is minimalist but
+                                statement-making. Perfect!"</p>
+                            <p class="review-author">— Emma K.</p>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-content">
+                            <p class="review-text">"After 6 months of daily wear, still looks brand new. Exceptional
+                                craftsmanship!"</p>
+                            <p class="review-author">— David P.</p>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-indicators">
+                <span class="indicator active" data-index="0"></span>
+                <span class="indicator" data-index="1"></span>
+                <span class="indicator" data-index="2"></span>
+                <span class="indicator" data-index="3"></span>
+                <span class="indicator" data-index="4"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="content-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <span>Is the bracelet waterproof?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, our bracelets are fully waterproof. Made from premium stainless steel 316L, they can be
+                            worn while swimming, showering, or participating in water sports without any damage or
+                            corrosion.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long is the warranty?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All ACCESSTYLE bracelets come with a comprehensive 12-month warranty covering any
+                            manufacturing defects. If you experience any issues, we'll replace or repair your bracelet
+                            free of charge.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Will it rust or tarnish?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Stainless steel 316L is highly corrosion-resistant and won't rust, tarnish, or discolor
+                            over time. Your bracelet will maintain its lustrous finish even with daily wear and exposure
+                            to the elements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is it comfortable for everyday wear?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Our bracelets are designed with comfort in mind. The lightweight stainless steel
+                            combined with smooth edges ensures you can wear it all day without irritation. Many
+                            customers report they forget they're even wearing it!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What sizes are available?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a full range of sizes from small to large, with adjustable options for the perfect
+                            fit. Each bracelet comes with our sizing guide to help you find your perfect size. If you
+                            need a custom size, we're happy to accommodate special requests.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">ACCESSTYLE</div>
+
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <p>&copy; 2025 ACCESSTYLE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
